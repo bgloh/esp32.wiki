@@ -9,7 +9,7 @@ If you try to upload a new sketch to your ESP32 and you get this error message �
 Having the right board name and COM por selected, follow these steps:
 
 Hold-down the “BOOT” button in your ESP32 board
-![boot-button](./images/boot-button.jpg)
+[[https://github.com/bgloh/esp32/blob/master/images/boot-button.png]]
 Press the “Upload” button in the Arduino IDE to upload your sketch:
 Arduino IDE uploading new sketch to ESP32
 After you see the  “Connecting….” message in your Arduino IDE, release the finger from the “BOOT” button:
