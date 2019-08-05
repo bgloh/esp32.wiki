@@ -13,10 +13,11 @@ Connect pin 5 (the clock, or SCL, pin) and pin 4 (the data, or SDA, pin) on the 
 
 If powering the boards independently is an issue, connect the 5V output of the Master to the VIN pin on the slave.
 
+![I2C connection diagrame](https://github.com/bgloh/esp32/blob/master/images/Arduino_I2C_master_slave_connection.png)
 
 image developed using Fritzing. For more circuit examples, see the Fritzing project page
 
-Schematic
+
 
 Code
 Master Writer Code - Program for Arduino 1
