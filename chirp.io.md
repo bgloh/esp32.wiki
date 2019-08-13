@@ -6,6 +6,7 @@
 
 - Copy/paste your Chirp app key, secret and config string into the credentials.h file. Important: Currently only the 16kHzand 16khz-mono protocols will work on embedded devices.
 
-- Only 4 bytes of data can be sent for embedded devices ( esp32 and AZ3166)!!
+- Only 4 bytes of data can be sent for embedded devices of AZ3166. 
+- __32 bytes__ of data can be sent using __ESP32__.
 
 
