@@ -2,13 +2,13 @@
 
 ### Connection
 
-| ESP32 devkit c v4 | AdaFruit UDA1334 | AdaFruit SPH0645 |
-|------------- | :----------: | -----------:|
-| 12 | - | DOUT |
-| 14 | - | BCLK |
-| 15 | - | LRCL |
-| 25 | DIN | - |
-| 27 | BCLK | - |
-| 26 | WSEL | - |
-|5v|VIN|-|
+| ESP32 devkit c v4 | AdaFruit UDA1334 | AdaFruit SPH0645 | description |
+|------------- | :----------: | -----------:| :--------------|
+| 12 | - | DOUT | |
+| 14 | - | BCLK | |
+| 15 | - | LRCL | frame clock(left/right clock) input|
+| 25 | DIN | - | serial data input|
+| 27 | BCLK | - | bit clock input |
+| 26 | WSEL | - | |
+|5v|VIN|-| |
 
