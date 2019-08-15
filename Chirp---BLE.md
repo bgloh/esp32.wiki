@@ -12,7 +12,8 @@
 | 26 | WSEL | - | |
 |5v|VIN|-| |
 
-### ESP32 scan related function
+### ESP32 scan : BLEAdvertisedDevice Class
+github : arduino-esp32/libraries/BLE/src/BLEAdvertisedDevice.h
 ```C
 class BLEAdvertisedDevice {
 public:
